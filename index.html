@@ -1,1 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Para Ti ❤️</title>
+<style>
+body{
+    text-align:center;
+    font-family:Arial;
+    background-color:#ffe6f2;
+}
+button{
+    padding:15px;
+    font-size:18px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background-color:#ff4da6;
+    color:white;
+}
+#mensaje{
+    font-size:20px;
+    margin-top:20px;
+}
+</style>
+</head>
 
+<body>
+
+<h1>Hola mi amor ❤️</h1>
+<p>Escoge una opción 👇</p>
+
+<button onclick="mensaje1()">¿Cuánto te amo?</button>
+<button onclick="mensaje2()">¿Eres especial?</button>
+<button onclick="mensaje3()">Sorpresa 🎁</button>
+
+<div id="mensaje"></div>
+
+<script>
+function mensaje1(){
+    document.getElementById("mensaje").innerHTML = 
+    "Te amo más que a nada en este mundo 💕";
+}
+
+function mensaje2(){
+    document.getElementById("mensaje").innerHTML = 
+    "Eres lo mejor que me ha pasado ❤️";
+}
+
+function mensaje3(){
+    document.getElementById("mensaje").innerHTML = 
+    "Siempre voy a estar contigo 💍✨";
+}
+</script>
+
+</body>
+</html>
